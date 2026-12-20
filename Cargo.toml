@@ -1,0 +1,19 @@
+[package]
+name = "n4-syscheck"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency fleet system check, live terminal telemetry and parallel SSH toolkit"
+license = "MIT"
+readme = "README.md"
+
+[[bin]]
+name = "n4-syscheck"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
